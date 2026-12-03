@@ -688,6 +688,14 @@
     "attribute": "コミカル",
     "image": "image/uruu2.webp"
   },
+  
+  {
+    "name": "リーリヤ",
+    "speed": 641,
+    "clan": 2,
+    "attribute": "コミカル",
+    "image": "image/lilja.webp"
+  },
 
   {
     "name": "榊野ヒイロ",
